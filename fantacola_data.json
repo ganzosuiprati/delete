@@ -17,7 +17,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Mazzocchi",
+          "nome": "Haps",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -64,22 +64,22 @@
       ],
       "formazione_trasferta": [
         {
-          "nome": "Piccoli",
+          "nome": "Odgaard",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Cambiaghi",
-          "percentuale": 50,
-          "ruolo": "A"
-        },
-        {
-          "nome": "Orsolini",
+          "nome": "Mbangula",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
           "nome": "Bernardeschi",
+          "percentuale": 50,
+          "ruolo": "A"
+        },
+        {
+          "nome": "Alhassane",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -109,7 +109,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Darmian",
+          "nome": "Vitik",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -193,12 +193,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Valeri",
-          "percentuale": 50,
-          "ruolo": "A"
-        },
-        {
-          "nome": "Bernabè",
+          "nome": "Carboni F.",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -208,12 +203,17 @@
           "ruolo": "A"
         },
         {
+          "nome": "Nicolussi Caviglia",
+          "percentuale": 50,
+          "ruolo": "A"
+        },
+        {
           "nome": "Fabbian",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Britschgi",
+          "nome": "Cremaschi",
           "percentuale": 50,
           "ruolo": "A"
         },
