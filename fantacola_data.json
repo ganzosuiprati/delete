@@ -726,7 +726,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Dybala",
+          "nome": "Mora",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -766,7 +766,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Mancini",
+          "nome": "Balerdi",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -783,12 +783,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Robinson J.",
+          "nome": "Mota",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Pessina",
+          "nome": "Robinson J.",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -798,12 +798,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Akinsanmiro",
+          "nome": "Pessina",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Foe Ondoa",
+          "nome": "Colombo L.",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -855,12 +855,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Liberali",
+          "nome": "Da Cunha",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Da Cunha",
+          "nome": "Milla",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -907,17 +907,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Alajbegovic",
-          "percentuale": 50,
-          "ruolo": "A"
-        },
-        {
           "nome": "Cambiaso",
-          "percentuale": 50,
-          "ruolo": "A"
-        },
-        {
-          "nome": "Douglas Luiz",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -927,7 +917,17 @@
           "ruolo": "A"
         },
         {
+          "nome": "Sarr P.",
+          "percentuale": 50,
+          "ruolo": "A"
+        },
+        {
           "nome": "McKennie",
+          "percentuale": 50,
+          "ruolo": "A"
+        },
+        {
+          "nome": "Celik",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -942,7 +942,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Celik",
+          "nome": "Kalulu",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -969,12 +969,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "N'Dri",
+          "nome": "Monteiro J.",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Maleh",
+          "nome": "Berisha M.",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -994,12 +994,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Tiago Gabriel",
+          "nome": "Gaspar K.",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Gaspar K.",
+          "nome": "Siebert",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -1036,7 +1036,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Ederson D.S.",
+          "nome": "Pasalic",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -1051,7 +1051,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Kolasinac",
+          "nome": "Kristensen T.",
           "percentuale": 50,
           "ruolo": "A"
         },
