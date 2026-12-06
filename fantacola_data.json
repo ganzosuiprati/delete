@@ -285,7 +285,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Calvani",
+          "nome": "Cittadini",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -342,12 +342,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Akanji",
+          "nome": "Stones",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Pavard",
+          "nome": "Akanji",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -374,7 +374,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Politano",
+          "nome": "Olivera",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -394,17 +394,17 @@
           "ruolo": "A"
         },
         {
-          "nome": "Spinazzola",
-          "percentuale": 50,
-          "ruolo": "A"
-        },
-        {
-          "nome": "Rrahmani",
+          "nome": "Favasuli",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
           "nome": "Beukema",
+          "percentuale": 50,
+          "ruolo": "A"
+        },
+        {
+          "nome": "Rrahmani",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -421,17 +421,22 @@
       ],
       "formazione_trasferta": [
         {
-          "nome": "Geubbels",
-          "percentuale": 50,
-          "ruolo": "A"
-        },
-        {
           "nome": "N'Dri",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Monteiro J.",
+          "nome": "Geubbels",
+          "percentuale": 50,
+          "ruolo": "A"
+        },
+        {
+          "nome": "Berisha M.",
+          "percentuale": 50,
+          "ruolo": "A"
+        },
+        {
+          "nome": "Maleh",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -442,11 +447,6 @@
         },
         {
           "nome": "Coulibaly L.",
-          "percentuale": 50,
-          "ruolo": "A"
-        },
-        {
-          "nome": "Berisha M.",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -488,7 +488,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "El Shaarawy",
+          "nome": "Traorè Hj.",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -498,12 +498,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Ellertsson",
+          "nome": "Mitaj",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Traorè Hj.",
+          "nome": "Sow",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -513,7 +513,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Ehizibue",
+          "nome": "Ellertsson",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -523,12 +523,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Otoa",
+          "nome": "Marcandalli",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Marcandalli",
+          "nome": "Ehizibue",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -540,12 +540,12 @@
       ],
       "formazione_trasferta": [
         {
-          "nome": "Simeone",
+          "nome": "Adams C.",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Adams C.",
+          "nome": "Simeone",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -585,7 +585,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Belghali",
+          "nome": "Patterson",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -679,12 +679,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Ederson D.S.",
+          "nome": "Kessiè",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Kessiè",
+          "nome": "Pasalic",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -855,7 +855,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Moreira",
+          "nome": "Bartesaghi",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -870,12 +870,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Hutchinson",
+          "nome": "Moreira",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Pavlovic",
+          "nome": "Diawara S.",
           "percentuale": 50,
           "ruolo": "A"
         },
