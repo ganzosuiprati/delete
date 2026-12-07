@@ -736,7 +736,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Celik",
+          "nome": "Cambiaso",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -746,17 +746,17 @@
           "ruolo": "A"
         },
         {
-          "nome": "Douglas Luiz",
-          "percentuale": 50,
-          "ruolo": "A"
-        },
-        {
           "nome": "McKennie",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Lucumì",
+          "nome": "Celik",
+          "percentuale": 50,
+          "ruolo": "A"
+        },
+        {
+          "nome": "Kelly L.",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -808,7 +808,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Abankwah",
+          "nome": "Vojvoda",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -823,7 +823,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Palma",
+          "nome": "Abankwah",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -897,12 +897,12 @@
       ],
       "formazione_trasferta": [
         {
-          "nome": "Elphege",
+          "nome": "Lontani",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Tourè E.",
+          "nome": "Elphege",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -912,7 +912,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Bernabè",
+          "nome": "Ordonez C.",
+          "percentuale": 50,
+          "ruolo": "A"
+        },
+        {
+          "nome": "Nicolussi Caviglia",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -922,12 +927,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Fabbian",
-          "percentuale": 50,
-          "ruolo": "A"
-        },
-        {
-          "nome": "Cremaschi",
+          "nome": "Delprato",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -942,7 +942,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Delprato",
+          "nome": "Diego Carlos",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -959,12 +959,12 @@
       "squadra_trasferta": "SASSUOLO",
       "formazione_casa": [
         {
-          "nome": "Yeboah J.",
+          "nome": "Adams A.",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Adams A.",
+          "nome": "Yeboah J.",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -1021,7 +1021,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Esposito Se.",
+          "nome": "Bowie",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -1031,7 +1031,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Sulemana I.",
+          "nome": "Bakola",
           "percentuale": 50,
           "ruolo": "A"
         },
