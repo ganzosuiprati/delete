@@ -7,12 +7,12 @@
       "squadra_trasferta": "FROSINONE",
       "formazione_casa": [
         {
-          "nome": "Zaniolo",
+          "nome": "Bayo V.",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Ekkelenkamp",
+          "nome": "Zaniolo",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -22,7 +22,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Alaba",
+          "nome": "Ekkelenkamp",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -47,7 +47,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Kabasele",
+          "nome": "Alaba",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -104,7 +104,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Calvani",
+          "nome": "Cittadini",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -585,7 +585,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Mancini",
+          "nome": "Balerdi",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -860,12 +860,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Gilmour",
+          "nome": "De Bruyne",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "De Bruyne",
+          "nome": "Zambo Anguissa",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -1165,12 +1165,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Birindelli",
+          "nome": "Tourè I.",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Lucchesi",
+          "nome": "Carboni A.",
           "percentuale": 50,
           "ruolo": "A"
         },
