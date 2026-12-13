@@ -523,7 +523,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Doekhi",
+          "nome": "Leite",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -555,7 +555,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Lulli",
+          "nome": "Molina N.",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -570,7 +570,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Molina N.",
+          "nome": "Lulli",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -617,7 +617,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Jones C.",
+          "nome": "Sucic P.",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -652,7 +652,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Provedel",
+          "nome": "Martinez Jo.",
           "percentuale": 50,
           "ruolo": "A"
         }
@@ -664,17 +664,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Simeone",
+          "nome": "Zapata D.",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Fortini",
-          "percentuale": 50,
-          "ruolo": "A"
-        },
-        {
-          "nome": "Casadei",
+          "nome": "Gineitis",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -684,7 +679,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Vlasic",
+          "nome": "Casadei",
+          "percentuale": 50,
+          "ruolo": "A"
+        },
+        {
+          "nome": "Braganca",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -721,7 +721,7 @@
       "squadra_trasferta": "FIORENTINA",
       "formazione_casa": [
         {
-          "nome": "Lontani",
+          "nome": "Frigan",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -731,7 +731,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Valeri",
+          "nome": "Almqvist",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -751,7 +751,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Delprato",
+          "nome": "Valeri",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -766,7 +766,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Drobnic",
+          "nome": "Delprato",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -778,12 +778,12 @@
       ],
       "formazione_trasferta": [
         {
-          "nome": "Goncalves P.",
+          "nome": "Pellegrino M.",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Pellegrino M.",
+          "nome": "Atta",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -850,7 +850,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Politano",
+          "nome": "Giovane",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -860,17 +860,17 @@
           "ruolo": "A"
         },
         {
+          "nome": "Gilmour",
+          "percentuale": 50,
+          "ruolo": "A"
+        },
+        {
           "nome": "De Bruyne",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Zambo Anguissa",
-          "percentuale": 50,
-          "ruolo": "A"
-        },
-        {
-          "nome": "Spinazzola",
+          "nome": "Olivera",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -927,11 +927,6 @@
           "ruolo": "A"
         },
         {
-          "nome": "Diawara S.",
-          "percentuale": 50,
-          "ruolo": "A"
-        },
-        {
           "nome": "Pavlovic",
           "percentuale": 50,
           "ruolo": "A"
@@ -943,6 +938,11 @@
         },
         {
           "nome": "Gila",
+          "percentuale": 50,
+          "ruolo": "A"
+        },
+        {
+          "nome": "Tomori",
           "percentuale": 50,
           "ruolo": "A"
         },
