@@ -302,7 +302,7 @@
       ],
       "formazione_trasferta": [
         {
-          "nome": "Frigan",
+          "nome": "Lontani",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -369,12 +369,17 @@
           "ruolo": "A"
         },
         {
+          "nome": "Cissè A.",
+          "percentuale": 50,
+          "ruolo": "A"
+        },
+        {
           "nome": "Pulisic",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Moreira",
+          "nome": "Bartesaghi",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -389,7 +394,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Hutchinson",
+          "nome": "Moreira",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -409,11 +414,6 @@
           "ruolo": "A"
         },
         {
-          "nome": "Tomori",
-          "percentuale": 50,
-          "ruolo": "A"
-        },
-        {
           "nome": "Maignan",
           "percentuale": 50,
           "ruolo": "A"
@@ -426,12 +426,17 @@
           "ruolo": "A"
         },
         {
-          "nome": "Baturina",
+          "nome": "Caqueret",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
           "nome": "Paz N.",
+          "percentuale": 50,
+          "ruolo": "A"
+        },
+        {
+          "nome": "Diao",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -446,11 +451,6 @@
           "ruolo": "A"
         },
         {
-          "nome": "Ricci S.",
-          "percentuale": 50,
-          "ruolo": "A"
-        },
-        {
           "nome": "Valle",
           "percentuale": 50,
           "ruolo": "A"
@@ -461,12 +461,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Chalobah T.",
+          "nome": "Kempf",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Couto",
+          "nome": "Chalobah T.",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -503,7 +503,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Konè M.",
+          "nome": "De Roon",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -513,7 +513,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Ghilardi",
+          "nome": "Rensch",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -550,7 +550,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Conceicao",
+          "nome": "Gonzalez N.",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -602,17 +602,17 @@
       "squadra_trasferta": "BOLOGNA",
       "formazione_casa": [
         {
+          "nome": "Goncalves P.",
+          "percentuale": 50,
+          "ruolo": "A"
+        },
+        {
           "nome": "Pellegrino M.",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Atta",
-          "percentuale": 50,
-          "ruolo": "A"
-        },
-        {
-          "nome": "Mastantuono",
+          "nome": "Gnonto",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -627,17 +627,17 @@
           "ruolo": "A"
         },
         {
-          "nome": "Ndour",
+          "nome": "Atta",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Joao Mario",
+          "nome": "Jimenez A.",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Ranieri L.",
+          "nome": "Viery",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -647,7 +647,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Jimenez A.",
+          "nome": "Dodò",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -684,7 +684,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Amondarain",
+          "nome": "El Azzouzi O.",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -1165,7 +1165,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Spinazzola",
+          "nome": "Olivera",
           "percentuale": 50,
           "ruolo": "A"
         },
