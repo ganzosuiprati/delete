@@ -379,7 +379,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Lulli",
+          "nome": "Wesley",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -394,12 +394,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Wesley",
+          "nome": "Lulli",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Hermoso",
+          "nome": "Balerdi",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -409,7 +409,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Balerdi",
+          "nome": "Ghilardi",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -959,7 +959,7 @@
       "squadra_trasferta": "NAPOLI",
       "formazione_casa": [
         {
-          "nome": "Lontani",
+          "nome": "Romero D.",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -1031,7 +1031,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Favasuli",
+          "nome": "Spinazzola",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -1046,7 +1046,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Di Lorenzo",
+          "nome": "Favasuli",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -1061,7 +1061,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Marianucci",
+          "nome": "Di Lorenzo",
           "percentuale": 50,
           "ruolo": "A"
         },
