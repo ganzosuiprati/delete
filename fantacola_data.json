@@ -136,7 +136,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Mastantuono",
+          "nome": "Gnonto",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -260,12 +260,12 @@
           "ruolo": "A"
         },
         {
-          "nome": "Braganca",
+          "nome": "Casadei",
           "percentuale": 50,
           "ruolo": "A"
         },
         {
-          "nome": "Casadei",
+          "nome": "Braganca",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -466,7 +466,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Oyono A.",
+          "nome": "Tchato",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -617,7 +617,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Zielinski",
+          "nome": "Sucic P.",
           "percentuale": 50,
           "ruolo": "A"
         },
@@ -652,7 +652,7 @@
           "ruolo": "A"
         },
         {
-          "nome": "Martinez Jo.",
+          "nome": "Provedel",
           "percentuale": 50,
           "ruolo": "A"
         }
@@ -840,7 +840,7 @@
       "squadra_trasferta": "ATALANTA",
       "formazione_casa": [
         {
-          "nome": "Bayo V.",
+          "nome": "Gueye",
           "percentuale": 50,
           "ruolo": "A"
         },
